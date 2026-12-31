@@ -1,0 +1,28 @@
+# 敏感配置（含 SMTP 授权码/账号）— 用 config.example.json 做模板
+config.json
+pi/config.json
+
+# 运行时产物
+__pycache__/
+*.pyc
+*.db
+*.log
+logs/
+profile/
+
+# 个人充电历史（不入库）
+小熊油耗*.xlsx
+*.xlsx
+
+# 项目上下文备忘（含户号/手机号/迁移校验码等个人信息）
+AGENTS.md
+
+# 调试/探测脚本（内含真实户号/脱敏户名）
+pi/probe*.py
+pi/cdp_explore*.py
+pi/explore*.py
+pi/diag.py
+pi/relogin.py
+pi/ttl_probe.py
+pi/wait_login.py
+probe_*.py

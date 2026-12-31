@@ -1,0 +1,18 @@
+{
+  "credentials": {
+    "phone": "网上国网注册手机号",
+    "password": "***",
+    "cons_no": "独立电表户号（可选；留空则自动发现并用第一个）",
+    "province_code": "山东省份码（可选；留空则从登录返回自动发现）"
+  },
+  "business": {
+    "recharge_amount": 50.0,
+    "settlement_days": [1, 2, 3, 4, 5],
+    "cost_method": "auto",
+    "cost_min": 0.0,
+    "cost_max": 200.0,
+    "usage_max_kwh": 100.0,
+    "use_mock": true
+  },
+  "data_dir": "./data"
+}

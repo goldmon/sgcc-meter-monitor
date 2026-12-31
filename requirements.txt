@@ -1,0 +1,11 @@
+# ── 离线 Mock + 测试：零第三方依赖（仅用 Python 标准库）──
+#    直接 `python run_demo.py` 或 `python -m pytest` 即可。
+
+# ── 真实国网客户端（SgccAppClient）才需要 ──
+#    不用真实取数时无需安装下面这些。
+requests>=2.28
+gmssl>=3.2          # 提供 from gmssl import func, sm2, sm3, sm4
+cryptography>=41.0  # 登录 checkCode 的 AES-ECB
+
+# 测试（可选）：
+# pytest>=7.0

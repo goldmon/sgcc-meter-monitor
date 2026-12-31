@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=电费监控-刷新数据
+Name[zh_CN]=电费监控-刷新数据
+Comment=打开95598常驻浏览器，需要时扫码，自动抓取余额和用电量入库
+Exec=/home/pi/dianfei/update_now.sh
+Icon=utilities-system-monitor
+Terminal=true
+Categories=Office;Finance;
+Keywords=dianfei;电费;95598;刷新;
