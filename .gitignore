@@ -26,3 +26,6 @@ pi/relogin.py
 pi/ttl_probe.py
 pi/wait_login.py
 probe_*.py
+
+# 隐私闸门敏感模式清单（pre-push 钩子用，绝不入库）
+.privacy_patterns
